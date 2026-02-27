@@ -1,131 +1,54 @@
 <!doctype html>
 <html lang="en">
-
 <head>
-  <base href="/">
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <meta name="Description" content="Demonstration for play-list-design">
-
-  <style>
-    :root, html, body {
-      margin: var(--ddd-spacing-0);
-      padding: var(--ddd-spacing-0);
-    }
-    #demo {
-      margin: var(--ddd-spacing-2);
-    }
-    play-list-design {
-      margin: var(--ddd-spacing-2);
-      border: var(--ddd-border-md);
-      border-radius: var(--ddd-radius-lg);
-    }
-    play-list-design:hover {
-      box-shadow: var(--ddd-boxShadow-sm);
-    }
-    #example {
-      --play-list-design-font-size: var(--ddd-font-size-l);
-      background-color: var(--ddd-accent-2);
-      color: var(--ddd-primary-17);
-    }
-  </style>
-  <title>play-list-design</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NFL Running Back Showcase</title>
 </head>
-
 <body>
-  <div id="demo">
-    <h1>play-list-design</h1>
-    <!-- this is going to do whatever the tag's defaults are -->
-    <h2>Default</h2>
-    <play-list-design></play-list-design>
-    <h2>Slot usage</h2>
-    <play-list-design data-accent="2" data-primary="17"><div>Sample slot content</div></play-list-design>
-    <h2>Property usage</h2>
-    <play-list-design id="example" title="Sample property title"></play-list-design>
-  </div>
-  <script type="module" src="./play-list-design.js"></script>
+  <play-list>
 
-  <!-- Take HAX, the Web and you further down the rabbit hole -->
-  <style>
-    #follow-the-white-rabbit {
-      margin: var(--ddd-spacing-4) auto var(--ddd-spacing-16)  var(--ddd-spacing-4);
-      background-color: var(--ddd-accent-4);
-      color: var(--ddd-theme-default-coalyGray);
-    }
-    #follow-the-white-rabbit[open] summary {
-      background-color: var(--ddd-accent-4) !important;
-      color: var(--ddd-theme-default-coalyGray);
-    }
-    #follow-the-white-rabbit[open] .content {
-      padding: var(--ddd-spacing-0) var(--ddd-spacing-4);
-    }
-    #follow-the-white-rabbit ul,
-    #follow-the-white-rabbit li {
-      padding: var(--ddd-spacing-0);
-      margin: var(--ddd-spacing-0);
-    }
-    #follow-the-white-rabbit li {
-      font-size: var(--ddd-font-size-xs);
-      list-style: none;
-    }
-    #follow-the-white-rabbit li strong,
-    #follow-the-white-rabbit li a {
-      padding: var(--ddd-spacing-2) var(--ddd-spacing-4);
-      color: var(--ddd-theme-default-coalyGray);
-      display: block;
-      font-weight: var(--ddd-font-weight-bold);
-    }
-    #follow-the-white-rabbit li:focus-within a,
-    #follow-the-white-rabbit li:hover a {
-      background-color: var(--ddd-theme-default-coalyGray);
-      color: var(--ddd-theme-default-globalNeon);
-    }
-  </style>
-  <details id="follow-the-white-rabbit" open>
-    <summary>How to Develop</summary>
-    <div class="content">
-      <p>
-      
-        <strong>Checkout project on github:</strong> <a href="https://github.com/justinlej12/play-list-design" target="_blank" rel="nofollow">Justin Lejeune/play-list-design</a>
-        
-      </p>
-      <p>
-        You can edit the current page by modifying <code>index.html</code><br />
-        To edit your <strong>play-list-design</strong> tag, modify <code>src/play-list-design.js</code>.
-        This file contains all the HTML, CSS and JavaScript used to render your elements above!
-      </p>
-      <p>
-        Web components are easy to follow once you get used to their pattern.
-        Below are links to help on your journey. Good luck, we need you!
-      </p>
-      <ul>
-        <li><a href="https://haxtheweb.org/documentation/ddd" target="_blank">🧑‍🎨 Learn DDD HAX Design system</a></li>
-        <li><a href="https://lit.dev/playground/" target="_blank" rel="nofollow">🔥 Learn Lit</a></li>
-        <li><a href="https://hax.psu.edu" target="_blank">🧙 HAX The Web @ Penn State</a></li>
-      </ul>
-      <h2>Join and Share HAX</h2>
-      <ul>
-        <li><a href="https://github.com/haxtheweb/issues/issues" target="_blank" rel="nofollow">🔮 Ideas to HAX Harder, Better, Faster, Stronger</a></li>
-        <li><a href="https://bit.ly/hax-the-linkedin" target="_blank" rel="nofollow">👔 Share on LinkedIn</a></li>
-        <li><a href="https://bit.ly/hax-the-x" target="_blank" rel="nofollow">🧵 Tweet on X</a></li>
-        <li><a href="https://bit.ly/hax-discord" target="_blank" rel="nofollow">💬 Join Community</a></li>
-      </ul>
-      <h2>Learn the languages and tools</h2>
-      <ul>
-        <li><a href="https://w3schools.com" target="_blank" rel="nofollow">🌐 Learn HTML</a></li>
-        <li><a href="https://web.dev/learn/css/" target="_blank" rel="nofollow">🎨 Learn CSS</a></li>
-        <li><a href="http://Javascript.info" target="_blank" rel="nofollow">💻 Learn JavaScript (JS)</a></li>
-        <li><a href="https://gitimmersion.com" target="_blank" rel="nofollow">🦺 Learn Git / Github</a></li>
-        <li><a href="https://nodesource.com/blog/an-absolute-beginners-guide-to-using-npm/" target="_blank" rel="nofollow">📦 Learn NPM</a></li>
-        <li><a href="http://learnux.io" target="_blank" rel="nofollow">📐 Learn UX / UI development</a></li>
-      </ul>
-      <h2>Find purpose and inspiration</h2>
-      <ul>
-        <li><a href="https://www.youtube.com/watch?v=eC7xzavzEKY" target="_blank" rel="nofollow">🐟 This is Water - David Foster Wallace</a></li>
-        <li><a href="https://www.youtube.com/watch?v=kYfNvmF0Bqw" target="_blank" rel="nofollow">🏗️ Secrets of Life - Steve Jobs</a></li>
-        <li><strong>💡 <em>Never. Stop. Innovating.</em></strong></li>
-      </ul>
-    </div>
-  </details>
+    <!--Christian McCaffrey-->
+    <play-list-slide
+      top-heading="San Francisco 49ers"
+      second-heading="Christian McCaffrey">
+      <p>Christian McCaffrey is widely regarded as one of the most complete running backs in modern NFL history. His ability to dominate both as a rusher and as a receiver makes him a true dual-threat weapon in any offensive system. With elite vision, quick acceleration, and exceptional route-running ability, McCaffrey forces defenses to account for him on every single snap.</p>
+      <p>What separates McCaffrey from many traditional running backs is his football intelligence. He reads blocks with patience, understands defensive leverage, and consistently finds soft spots in coverage when lined up as a receiver. His versatility allows offensive coordinators to move him across the formation, creating mismatches against linebackers and safeties.</p>
+      <p>During his peak seasons, McCaffrey has produced massive rushing totals while also eclipsing 1,000 receiving yards, showcasing rare endurance and durability. His ability to stay balanced through contact and turn short gains into explosive plays makes him one of the most dangerous open-field players in the league.</p>
+      <p>In San Francisco’s offensive system, McCaffrey thrives because of creative play design and pre-snap motion. Whether running inside zone, catching screens, or splitting wide as a receiver, he consistently impacts the game in multiple ways. Few players in the NFL can control a game’s tempo the way McCaffrey can when fully healthy.</p>
+    </play-list-slide>
+
+    <!--Kenneth Walker III-->
+    <play-list-slide
+      top-heading="Seattle Seahawks"
+      second-heading="Kenneth Walker III">
+      <p>Kenneth Walker III burst onto the NFL scene with explosive speed and elite change-of-direction ability. Known for his sharp cuts and home-run capability, Walker has the rare talent to turn a small crease into a breakaway touchdown in seconds.</p>
+      <p>Walker’s running style is aggressive and decisive. He plants his foot and accelerates vertically, often catching defenders flat-footed. His lateral agility allows him to string together multiple cuts without losing momentum, which makes him especially dangerous in open space.</p>
+      <p>Despite not being the largest running back in the league, Walker runs with surprising power. He consistently finishes runs forward and does not shy away from contact. His competitive toughness and balance help him absorb hits while maintaining speed.</p>
+      <p>In Seattle’s offense, Walker provides explosive balance to the passing game. Defenses must respect his ability to break off long runs, which opens up play-action opportunities. As he continues to develop in pass protection and receiving, Walker has the potential to become one of the league’s premier all-purpose backs.</p>
+    </play-list-slide>
+
+    <!--Jonathan Taylor-->
+    <play-list-slide
+      top-heading="Indianapolis Colts"
+      second-heading="Jonathan Taylor">
+      <p>Jonathan Taylor combines elite size, strength, and long speed in a way that very few running backs can. At his best, Taylor is a downhill force capable of wearing down defenses over four quarters. His powerful stride and acceleration through the second level make him a constant big-play threat.</p>
+      <p>Taylor first established himself as a dominant rusher by leading the league in rushing yards during a breakout season. His ability to consistently gain chunk yardage between the tackles makes him a foundational piece of the Colts’ offense.</p>
+      <p>What makes Taylor especially dangerous is his second-level burst. Once he clears the defensive line, he has the speed to outrun safeties and finish long touchdowns. His blend of power and acceleration forces defenders into difficult tackling situations.</p>
+      <p>Taylor thrives in zone-based rushing schemes where patience and timing are critical. When healthy, he serves as the engine of Indianapolis’ offense, controlling the clock and dictating physicality at the line of scrimmage.</p>
+    </play-list-slide>
+
+    <!--Derrick Henry-->
+    <play-list-slide
+      top-heading="Baltimore Ravens"
+      second-heading="Derrick Henry">
+      <p>Derrick Henry, often referred to as "King Henry," is one of the most physically imposing running backs the NFL has ever seen. Standing over six feet tall and weighing more than 240 pounds, Henry combines rare size with breakaway speed that overwhelms defenders.</p>
+      <p>Henry’s running style is built on power and endurance. Early in games he methodically wears down defensive fronts, and by the fourth quarter he often breaks massive runs against exhausted tacklers. His signature stiff-arm has become one of the most feared moves in professional football.</p>
+      <p>Unlike many power backs, Henry possesses legitimate long-speed. Once he reaches the open field, few defenders can catch him from behind. His ability to turn routine carries into 60-yard touchdowns makes him uniquely dangerous.</p>
+      <p>Throughout his career, Henry has delivered dominant playoff performances and multiple 200-yard rushing games. His presence alone changes defensive strategy, forcing teams to stack the box and commit extra resources to stopping the run. Few players embody physical dominance at the running back position the way Derrick Henry does.</p>
+    </play-list-slide>
+    
+  </play-list>
+  <script type="module" src="./play-list-design.js"></script>
 </body>
 </html>
